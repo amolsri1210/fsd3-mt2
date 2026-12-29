@@ -13,7 +13,7 @@ services:
       - key: MONGODB_URI
         sync: false
       - key: FRONTEND_URL
-        value: https://fsd3-mt2-frontend.onrender.com
+        value: https://fsd3-mt2-frontend-lwyq.onrender.com
   - type: web
     name: fsd3-mt2-frontend
     runtime: static
