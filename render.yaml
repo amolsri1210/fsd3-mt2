@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: fsd3-mt2-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: FRONTEND_URL
+        value: https://fsd3-mt2-frontend.onrender.com
+  - type: web
+    name: fsd3-mt2-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        fromService:
+          type: web
+          name: fsd3-mt2-api
+          envVarKey: RENDER_EXTERNAL_URL

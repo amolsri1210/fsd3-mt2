@@ -1,0 +1,2 @@
+import { NavLink } from 'react-router-dom';
+export default function Navbar() { return <header className="topbar"><NavLink className="brand" to="/"><span className="brand-mark">↗</span><span>Found<span className="brand-dot">.</span><small>CAMPUS LOST & FOUND</small></span></NavLink><nav><NavLink to="/" end>Overview</NavLink><NavLink to="/browse">Browse reports</NavLink><NavLink className="nav-report" to="/report">+ Report an item</NavLink></nav></header>; }
