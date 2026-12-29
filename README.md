@@ -5,7 +5,7 @@ live url:-https://fsd3-mt2-frontend-lwyq.onrender.com/
 
 ## Project structure
 
-See `frontend/` and `backend/` for the required separate applications. Student identity is shown in the footer of every frontend page.
+See `frontend/` and `backend/` for the required separate applications. `backend/app.jsx` configures and exports the Express application; `backend/server.js` connects MongoDB and starts it. Student identity is shown in the footer of every frontend page.
 
 ## Run locally
 
